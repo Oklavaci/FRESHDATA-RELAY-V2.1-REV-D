@@ -1,0 +1,7 @@
+Record=TopLevelDocument|FileName=EEPROM.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=EEPROM.SchDoc|FileName=OUTPUT.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=EEPROM.SchDoc|FileName=POWER.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=EEPROM.SchDoc|FileName=RAK3172.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=EEPROM.SchDoc|FileName=RF.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=EEPROM.SchDoc|FileName=UART SWITCH.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=EEPROM.SchDoc|FileName=USB.SchDoc|SheetNumber=4
